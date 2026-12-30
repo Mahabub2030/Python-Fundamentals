@@ -77,4 +77,11 @@ else:
 employees = ["Ali", "Ahmed", "Rahim"]
 
 for employee in employees:
-    print(employee))
+    # print(employee))
+
+ # while Loop
+
+ count = 1
+ while count <=5:
+       print(count)
+       count += 1
