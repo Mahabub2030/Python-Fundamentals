@@ -89,7 +89,30 @@ employees = ["Ali", "Ahmed", "Rahim"]
 # break and continue
 
 #break
-for i in range(1,2):
- if i == 4:
-  break
- print(i)
+# for i in range(1,2):
+#  if i == 4:
+#   break
+#  print(i)
+
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+
+# Employee Attendance
+
+employees = [
+    {"name": "Ali", "status": "Present"},
+    {"name": "Ahmed", "status": "Vacation"},
+    {"name": "Rahim", "status": "Vacation"},
+]
+
+for employee in employees:
+    if employee["status"] == "Present":
+        print(employee["name"], "is present")
+    elif employee["status"] == "Absent":
+        print(employee["name"], "is absent")
+    elif employee["status"] == "Vacation":
+        print(employee["name"], "is on vacation")
+    else:
+        print(employee["name"], f"has status: {employee['status']}")
