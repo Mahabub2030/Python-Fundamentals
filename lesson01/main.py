@@ -76,12 +76,20 @@ else:
 
 employees = ["Ali", "Ahmed", "Rahim"]
 
-for employee in employees:
+# for employee in employees:
     # print(employee))
 
  # while Loop
 
- count = 1
- while count <=5:
-       print(count)
-       count += 1
+ # count = 1
+ # while count <=5:
+ #       # print(count)
+ #       # count += 1
+
+# break and continue
+
+#break
+for i in range(1,2):
+ if i == 4:
+  break
+ print(i)
